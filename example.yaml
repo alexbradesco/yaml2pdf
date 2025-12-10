@@ -1,0 +1,30 @@
+name: John Doe
+age: 30
+email: john.doe@example.com
+address:
+  street: 123 Main St
+  city: New York
+  state: NY
+  zip: 10001
+hobbies:
+  - reading
+  - coding
+  - hiking
+  - photography
+skills:
+  - name: Python
+    level: Expert
+    years: 5
+  - name: JavaScript
+    level: Intermediate
+    years: 3
+  - name: Docker
+    level: Advanced
+    years: 2
+projects:
+  - title: YAML to PDF Converter
+    status: Active
+    description: A tool to convert YAML files to PDF documents
+  - title: Web Dashboard
+    status: Completed
+    description: Analytics dashboard for business metrics
